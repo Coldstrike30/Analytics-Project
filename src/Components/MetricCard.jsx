@@ -1,7 +1,10 @@
+
+
 import React from 'react';
 import { EllipsisVertical } from "lucide-react";
 
-const MetricCard = ({ title, value, change, trend = "up", Icon, iconColor = "#22C55E", noTopBorder }) => {
+
+const MetricCard = ({ title, value, change, trend = "up", Icon, iconColor = "#22C55E", noTopBorder, onClickDetail }) => {
   const trendColor = trend === "up" ? "text-green-600" : "text-red-500";
   const trendArrow = trend === "up" ? "↑" : "↓";
 
@@ -25,7 +28,11 @@ const MetricCard = ({ title, value, change, trend = "up", Icon, iconColor = "#22
               {title}
             </div>
           </div>
-          <button className="text-gray-500 p-1 rounded-full hover:bg-gray-100">
+        
+          <button 
+            className="text-gray-500 p-1 rounded-full hover:bg-gray-100" 
+            onClick={onClickDetail} 
+          >
             <EllipsisVertical className="w-5 h-5" />
           </button>
         </div>

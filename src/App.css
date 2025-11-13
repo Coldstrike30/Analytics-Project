@@ -40,3 +40,10 @@
 .read-the-docs {
   color: #888;
 }
+
+.full-width-page {
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  text-align: left; /* optional */
+}
